@@ -15,7 +15,7 @@ startDate_2=120000,
 nTimeSteps=2160,
 ```
 
-## Outputs
+## Output Variables
 Outputs are defined in 
 [data.diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/input_init/NAMELIST/data.diagnostics) 
 ```
@@ -42,7 +42,7 @@ Output folder is created by:
 python3 mkdir_subdir_diags.py
 ```
 All possible outputs (>300) are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)  
-Variables explained with comments: [ECCOv4r4_variable_metadata.json](https://github.com/ECCO-GROUP/ECCO-v4-Configurations/blob/master/ECCOv4%20Release%204/metadata/ECCOv4r4_variable_metadata.json)
+Output variables explained with comments: [ECCOv4r4_variable_metadata.json](https://github.com/ECCO-GROUP/ECCO-v4-Configurations/blob/master/ECCOv4%20Release%204/metadata/ECCOv4r4_variable_metadata.json)
 
 ## Other parameters ???
 * in data: monitorFreq, adjMonitorFreq and other Freq variables
