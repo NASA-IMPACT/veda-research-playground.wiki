@@ -35,5 +35,9 @@ filename(1) = 'diags/ADVr_SLT_mon_mean/ADVr_SLT_mon_mean',
 The frequency is defined in second:
 * weekly: 604800
 * monthly: 2635200
-* yearly: 31536000
+* yearly: 31536000  
+Output folder is created by:
+```
+python3 mkdir_subdir_diags.py
+```
 All possible outputs are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)
