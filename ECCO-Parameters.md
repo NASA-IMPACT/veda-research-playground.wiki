@@ -35,7 +35,8 @@ filename(1) = 'diags/ADVr_SLT_mon_mean/ADVr_SLT_mon_mean',
 The frequency is defined in second:
 * weekly: 604800
 * monthly: 2635200
-* yearly: 31536000  
+* yearly: 31536000 
+ 
 Output folder is created by:
 ```
 python3 mkdir_subdir_diags.py
@@ -43,5 +44,7 @@ python3 mkdir_subdir_diags.py
 All possible outputs (>300) are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)  
 Variables explained with comments: [ECCOv4r4_variable_metadata.json](https://github.com/ECCO-GROUP/ECCO-v4-Configurations/blob/master/ECCOv4%20Release%204/metadata/ECCOv4r4_variable_metadata.json)
 
-## Other parameters
-
+## Other parameters ???
+* in data: monitorFreq, adjMonitorFreq and other Freq variables
+* in data: gravity
+* in data.diagnostics: stat_region (default 1 -- global)
