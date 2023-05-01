@@ -18,5 +18,22 @@ nTimeSteps=2160,
 ## Outputs
 Outputs are defined in 
 [data.diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/input_init/NAMELIST/data.diagnostics) 
-
+```
+# for each output-stream:
+#  filename(n) : prefix of the output file name (only 8.c long) for outp.stream n
+#  frequency(n):< 0 : write snap-shot output every multiple of |frequency| (iter)
+#               > 0 : write time-average output every multiple of frequency (iter)
+#  levels(:,n) : list of levels to write to file (Notes: declared as REAL)
+#                 when this entry is missing, select all common levels of this list
+#  fields(:,n) : list of diagnostics fields (8.c) (see "available_diagnostics" file
+#                 for the list of all available diag. in this particular config)
+#--------------------------------------------------------------------
+frequency(1) = 2635200.0,
+fields(1,1) = 'ADVr_SLT',
+filename(1) = 'diags/ADVr_SLT_mon_mean/ADVr_SLT_mon_mean',
+```
+The frequency is defined in second:
+* weekly: 604800
+* monthly: 2635200
+* yearly: 31536000
 All possible outputs are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)
