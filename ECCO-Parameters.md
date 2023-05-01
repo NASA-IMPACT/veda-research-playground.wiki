@@ -40,4 +40,8 @@ Output folder is created by:
 ```
 python3 mkdir_subdir_diags.py
 ```
-All possible outputs are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)
+All possible outputs (>300) are listed [available_diagnostics](https://ecco.jpl.nasa.gov/drive/files/Version4/Release4/doc/available_diagnostics.log)  
+Variables explained with comments: [ECCOv4r4_variable_metadata.json](https://github.com/ECCO-GROUP/ECCO-v4-Configurations/blob/master/ECCOv4%20Release%204/metadata/ECCOv4r4_variable_metadata.json)
+
+## Other parameters
+
